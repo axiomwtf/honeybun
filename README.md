@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./honeybun.svg" alt="honeybun" width="320">
-</p>
-
 # honeybun
 
 **Up to 8.4x faster than Bun. One binary. One toolchain.**
